@@ -3,7 +3,7 @@
 ## Ontologias 
 
 - Cliente común
-- locker
+- Locker
 - Cliente vendedor
 - Proveedor de espacio 
 
@@ -14,3 +14,6 @@
 - Pago de  servicios exitoso
 - Pago de servicio rechazado
 - Recordatorio de locker ocupado
+- Pago de servicios cobrado
+- Pago de servicios retenido
+- Locker cercano
